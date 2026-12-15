@@ -1,0 +1,66 @@
+{
+    "name": "ismailnakkar/laravel-notify-once",
+    "description": "A Laravel notification sent once per key and window: an atomic cache mark taken in shouldSend(), which a queued retry of the same notification still passes.",
+    "keywords": [
+        "laravel",
+        "notifications",
+        "deduplication",
+        "cache",
+        "queue"
+    ],
+    "homepage": "https://github.com/ismailnakkar/laravel-notify-once",
+    "license": "MIT",
+    "type": "library",
+    "authors": [
+        {
+            "name": "Ismail Nakkar",
+            "email": "juge.steam@gmail.com"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/ismailnakkar/laravel-notify-once/issues"
+    },
+    "require": {
+        "php": "^8.4",
+        "laravel/framework": "^13.0"
+    },
+    "require-dev": {
+        "fakerphp/faker": "^1.24",
+        "larastan/larastan": "^3.16",
+        "laravel/pint": "^1.27",
+        "orchestra/testbench": "^11.0",
+        "phpunit/phpunit": "^12.5.8 || ^13.0",
+        "symfony/translation": "^6.4.3 || ^7.0.3 || ^8.0",
+        "symfony/translation-contracts": "^2.5.3 || ^3.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "NotifyOnce\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "NotifyOnce\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit",
+        "lint": "vendor/bin/pint",
+        "analyse": "vendor/bin/phpstan analyse --memory-limit=1G",
+        "check": [
+            "@lint --test",
+            "@analyse",
+            "@test"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "NotifyOnce\\NotifyOnceServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
