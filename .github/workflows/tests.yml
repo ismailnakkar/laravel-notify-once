@@ -36,7 +36,7 @@ jobs:
           php-version: ${{ matrix.php }}
           coverage: none
 
-      # Laravel 13.0, the prefer-lowest floor, has advisories; only advisory blocking is turned off.
+      # The lowest leg installs the declared floor, Laravel 13.10, which has advisories: only advisory blocking is off.
       # require-dev's fakerphp/faker ^1.24 lifts testbench's ^1.23: 1.23.0 fails the suite on a PHP 8.4 deprecation, as
       # do the symfony/translation and translation-contracts floors below the ones require-dev names (Carbon loads them).
       - run: composer update --${{ matrix.deps }} --prefer-dist --no-interaction --no-progress

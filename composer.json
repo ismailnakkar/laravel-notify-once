@@ -22,14 +22,14 @@
     },
     "require": {
         "php": "^8.4",
-        "laravel/framework": "^13.0"
+        "laravel/framework": "^13.10"
     },
     "require-dev": {
         "fakerphp/faker": "^1.24",
         "larastan/larastan": "^3.16",
         "laravel/pint": "^1.27",
         "orchestra/testbench": "^11.0",
-        "phpunit/phpunit": "^12.5.8 || ^13.0",
+        "phpunit/phpunit": "^13.2",
         "symfony/translation": "^6.4.3 || ^7.0.3 || ^8.0",
         "symfony/translation-contracts": "^2.5.3 || ^3.5"
     },

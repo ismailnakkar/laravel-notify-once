@@ -37,7 +37,7 @@ $member->notify(new DailyLimitReached(Date::now()->toDateString())); // dropped 
 
 ## Install
 
-Needs PHP 8.4+, Laravel 13, and a cache store every server and queue worker shares.
+Needs PHP 8.4+, Laravel 13.10+, and a cache store every server and queue worker shares.
 
 ```bash
 composer require ismailnakkar/laravel-notify-once
@@ -124,7 +124,9 @@ SQLite table.
 
 ## Upgrading
 
-The first release, 0.1.0, has nothing to upgrade from.
+### From 0.1
+
+0.2 requires Laravel 13.10 or newer; nothing else changes.
 
 ## Licence
 
